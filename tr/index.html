@@ -85,7 +85,7 @@
 <div class="hero">
 <h1>Gizlilik politikası</h1>
 <p>MyFahrtenbuch Android uygulaması için.</p>
-<time datetime="2026-11-22">22 Kasım 2026</time>
+<time datetime="2026-11-28">2026-11-28</time>
 </div>
 <nav class="toc" aria-label="Gizlilik politikası"><a href="#logbook">Sürüş günlüğü ve makbuzlar</a><a href="#gps">GPS ve araç Bluetooth’u</a><a href="#export">Dışa aktarma ve yedekler</a><a href="#ads">Reklamlar ve rıza</a><a href="#rights">Haklarınız</a></nav>
 <section id="controller" aria-labelledby="controller-heading">
@@ -99,16 +99,18 @@
 <section id="gps" aria-labelledby="gps-heading">
     <h2 id="gps-heading">GPS ve araç Bluetooth’u</h2>
     <p>GPS isteğe bağlıdır. Kayıt sırasında kesin konum, arka planda ve ekran kilitliyken de işlenir. Başlangıç ve bitiş koordinatları, mesafe, zamanlar ve algılanan GPS kesintileri saklanır. İsteğe bağlı Bluetooth, seçilen eşleştirilmiş cihaz bağlanınca kaydı başlatır ve bağlantı kesilince bitirir. Bluetooth ve arka plan konum izinleri gerekir. Bildirim kaydı gösterir. Sürüş ve GPS verileri veri sorumlusuna veya AdMob’a gönderilmez. Dayanak GDPR md. 6(1)(b). Otomatiği kapatabilir veya Android izinlerini geri alabilirsiniz.</p>
-<p>İsteğe bağlı olarak uygulama GPS noktalarını adreslere dönüştürür. Bunun için Android Geocoder koordinatları cihazın coğrafi kodlama hizmetine, çoğu cihazda Google&#39;a gönderir. Adresler cihazda kalır. Hukuki dayanak GDPR md. 6(1)(a)&#39;dır. İşlevi ayarlardan kapatabilirsiniz, uygulama bu durumda adresleri siler.</p>
+<p>Kaydedilen başlangıç ​​ve bitiş noktalarının adreslerini aramak için isteğe bağlı olarak Android Geocoder&#x27;ı kullanabilirsiniz. Ayar varsayılan olarak kapalıdır. Geocoder, sağlayıcısı farklılık gösterebilen cihazınızın coğrafi kodlama servisine kesin koordinatlar gönderebilir. Uygulama, ortaya çıkan adresleri yerel olarak saklar. Dışa aktarılan CSV ve PDF raporları koordinatları ve mevcut tüm adresleri içerebilir. Adres aramanın yasal dayanağı, GDPR&#x27;nin 6(1)(a) Maddesi kapsamındaki izindir. Ayarlar&#x27;da adres aramayı kapatmak, uygulamada saklanan adresleri kaldırır. Ayrı olarak dışa aktardığınız kopyaları kaldırın.</p>
   </section>
 <section id="export" aria-labelledby="export-heading">
     <h2 id="export-heading">Dışa aktarma ve yedekler</h2>
     <p>PDF, CSV ve şifreli yedeklerin konumunu siz seçersiniz. Bulut seçerseniz veya dosya paylaşırsanız, seçilen hizmet ya da alıcı dosyayı alır. Dış kopyaları ayrıca silin.</p>
 <p>İsteğe bağlı olarak uygulama her hafta seçtiğiniz bir klasöre şifreli bir yedek kaydeder ve son dört dosyayı saklar. Parola, Android Keystore ile şifrelenmiş olarak cihazda saklanır.</p>
+    <p id="recording-diagnostics">İsteğe bağlı kayıt tanılama günlüğü, yerel olarak 200&#x27;e kadar tarihli kayıt olayını saklar. Tanılamanın kapatılması günlüğü siler. Bunu CSV olarak dışa aktarabilir ve alıcıyı veya depolama sağlayıcısını seçebilirsiniz.</p>
   </section>
 <section id="ads" aria-labelledby="ads-heading">
     <h2 id="ads-heading">Reklamlar ve rıza</h2>
     <p>Reklam açıksa Google AdMob banner’ları sürüş kaydı yapılmadığında raporlarda görünür. Google UMP rızayı kontrol eder ve seçimi saklar. AEA sağlayıcısı Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, İrlanda’dır. Google ve belirtilen iş ortakları IP, uygulama ve cihaz verileri, reklam tanımlayıcıları, yaklaşık konum, rıza, etkileşimler ve tanılama verilerini reklam gösterme, ölçme, dolandırıcılığı önleme ve gerekli rızayla kişiselleştirme için işleyebilir. İşleme AEA dışında olabilir. Saklama ve güvenceler Google açıklamalarındadır. Rıza gerekiyorsa GDPR md. 6(1)(a), Almanya’da cihaza erişim için TDDDG § 25(1) uygulanır. Seçimi belgelemek md. 6(1)(c)’ye dayanabilir. Rızayı reddedebilir veya geleceğe yönelik iptal edebilirsiniz. Varsa seçenekler “Mehr” → “Datenschutz für Werbung” bölümündedir.</p><div class="related"><a href="https://policies.google.com/privacy?hl=tr">Google · Gizlilik politikası</a><a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google AdMob</a></div>
+    <p id="ad-free-purchase">Google Play aracılığıyla isteğe bağlı tek seferlik satın alma, reklamları kaldırır. Ödemeleri Google Play yönetir. Uygulama, satın alma işlemini Google Play ile kontrol eder veya geri yükler ve yetkilendirmeyi cihazınıza kaydeder. Satın alma işlemini sağlamak için gereken işleme, GDPR&#x27;nin 6(1)(b) Maddesinde yasal bir temele sahiptir.</p>
   </section>
 <section id="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">İletişim ve barındırma</h2>

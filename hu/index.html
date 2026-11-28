@@ -85,7 +85,7 @@
 <div class="hero">
 <h1>Adatvédelmi tájékoztató</h1>
 <p>A MyFahrtenbuch Android-alkalmazáshoz.</p>
-<time datetime="2026-11-22">2026. november 22.</time>
+<time datetime="2026-11-28">2026-11-28</time>
 </div>
 <nav class="toc" aria-label="Adatvédelmi tájékoztató"><a href="#logbook">Menetnapló és bizonylatok</a><a href="#gps">GPS és autós Bluetooth</a><a href="#export">Exportálás és biztonsági mentés</a><a href="#ads">Hirdetések és hozzájárulás</a><a href="#rights">Az Ön jogai</a></nav>
 <section id="controller" aria-labelledby="controller-heading">
@@ -99,16 +99,18 @@
 <section id="gps" aria-labelledby="gps-heading">
     <h2 id="gps-heading">GPS és autós Bluetooth</h2>
     <p>A GPS választható. Rögzítéskor az alkalmazás a pontos helyet a háttérben és zárolt képernyőnél is kezeli. Rögzíti a kezdő- és végkoordinátákat, távolságot, időket és az észlelt GPS-kimaradásokat. A választható Bluetooth-funkció a kijelölt párosított eszköz csatlakozásakor indul, leválásakor leáll. Bluetooth- és háttérbeli helyengedély kell hozzá. A rögzítést értesítés jelzi. Az adatkezelő és az AdMob nem kap menet- vagy GPS-adatokat. Jogalap: GDPR 6. cikk (1) b). Az automatika kikapcsolható, az Android-engedély visszavonható.</p>
-<p>Az alkalmazás igény szerint címekké alakítja a GPS-pontokat. Ehhez az Android Geocoder elküldi a koordinátákat az eszköz geokódoló szolgáltatásának, a legtöbb eszközön a Google-nek. A címek az eszközön maradnak. A jogalap a GDPR 6. cikk (1) bekezdés a) pontja. A funkciót a beállításokban kikapcsolhatja, ekkor az alkalmazás törli a címeket.</p>
+<p>Opcionálisan használhatja az Android Geocodert a rögzített kezdő- és végpontok címeinek megkeresésére. A beállítás alapértelmezés szerint ki van kapcsolva. A Geocoder pontos koordinátákat tud küldeni a készülék geokódoló szolgáltatásának, amelynek szolgáltatója változhat. Az alkalmazás helyben tárolja a kapott címeket. Az exportált CSV- és PDF-jelentések tartalmazhatnak koordinátákat és bármilyen elérhető címet. A címkeresés jogalapja a GDPR 6. cikke (1) bekezdésének a) pontja szerinti hozzájárulás. A címkeresés kikapcsolása a Beállításokban eltávolítja az alkalmazásban tárolt címeket. Távolítsa el a külön exportált másolatokat.</p>
   </section>
 <section id="export" aria-labelledby="export-heading">
     <h2 id="export-heading">Exportálás és biztonsági mentés</h2>
     <p>Ön választja ki a PDF-, CSV- és titkosított mentési fájl helyét. Megosztásnál vagy felhő mentésnél a kiválasztott címzett vagy szolgáltató kapja a fájlt. A külső példányok külön törölhetők.</p>
 <p>Az alkalmazás igény szerint hetente titkosított biztonsági mentést készít egy Ön által választott mappába, és megtartja az utolsó négy fájlt. A jelszót az eszköz titkosítva tárolja az Android Keystore segítségével.</p>
+    <p id="recording-diagnostics">Az opcionális rögzítési diagnosztikai napló legfeljebb 200 dátummal rendelkező rögzítési eseményt tárol helyben. A diagnosztika kikapcsolása törli a naplót. Exportálhatja CSV-ként, és kiválaszthatja a címzettet vagy a tárhelyszolgáltatót.</p>
   </section>
 <section id="ads" aria-labelledby="ads-heading">
     <h2 id="ads-heading">Hirdetések és hozzájárulás</h2>
     <p>Ha a hirdetések be vannak kapcsolva, a Google AdMob bannereket jelenít meg a jelentéseknél, út rögzítése közben viszont nem. A Google UMP ellenőrzi a hozzájárulást és menti a választást. Az EGT szolgáltatója a Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Írország. A Google és a megjelölt partnerek kezelhetik az IP-címet, az eszköz és az alkalmazás adatait, hirdetési azonosítókat, hozzávetőleges helyet, hozzájárulást, interakciókat és diagnosztikát megjelenítéshez, méréshez, csalás elleni védelemhez és szükséges hozzájárulással személyre szabáshoz. Az adatkezelés az EGT-n kívül is történhet. A megőrzést és garanciákat a Google ismerteti. A szükséges hozzájárulás alapja a GDPR 6. cikk (1) a), németországi eszközhozzáférésnél a TDDDG 25. § (1). A választás dokumentálása a c) ponton alapulhat. A hozzájárulás megtagadható és a jövőre visszavonható. Az elérhető lehetőségek: „Mehr” → „Datenschutz für Werbung”.</p><div class="related"><a href="https://policies.google.com/privacy?hl=hu">Google · Adatvédelmi tájékoztató</a><a href="https://policies.google.com/technologies/partner-sites?hl=hu">Google AdMob</a></div>
+    <p id="ad-free-purchase">A Google Playen keresztül történő opcionális egyszeri vásárlás eltávolítja a hirdetéseket. A Google Play kezeli a fizetéseket. Az alkalmazás ellenőrzi vagy visszaállítja a vásárlást a Google Playen, és elmenti a jogosultságot az Ön eszközére. A vásárlás biztosításához szükséges feldolgozás jogalapja a GDPR 6. cikke (1) bekezdésének b) pontja.</p>
   </section>
 <section id="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">Kapcsolat és tárhely</h2>

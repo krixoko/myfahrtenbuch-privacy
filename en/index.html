@@ -85,7 +85,7 @@
 <div class="hero">
 <h1>Privacy policy</h1>
 <p>For the MyFahrtenbuch Android app.</p>
-<time datetime="2026-11-22">November 22, 2026</time>
+<time datetime="2026-11-28">2026-11-28</time>
 </div>
 <nav class="toc" aria-label="Privacy policy"><a href="#logbook">Logbook and receipts</a><a href="#gps">GPS and in-car Bluetooth</a><a href="#export">Exports and backups</a><a href="#ads">Advertising and consent</a><a href="#rights">Your rights</a></nav>
 <section id="controller" aria-labelledby="controller-heading">
@@ -99,17 +99,19 @@
 <section id="gps" aria-labelledby="gps-heading">
     <h2 id="gps-heading">GPS and in-car Bluetooth</h2>
     <p>GPS is optional. During recording, the app processes precise location readings, including in the background and with the screen locked. It keeps start and end coordinates, distance, timestamps and detected GPS gaps. Optional in-car Bluetooth uses the selected paired device to start when connected and stop when disconnected. It requires Bluetooth and background location permissions. A notification shows when recording is active. Trip and GPS data are not sent to the controller or AdMob. The legal basis is GDPR Article 6(1)(b). Disable automatic recording or revoke permissions in Android at any time.</p>
-<p>Optionally, the app turns GPS points into addresses. For this, the Android Geocoder sends the coordinates to the geocoding service of the device, on most devices Google. The addresses stay on the device. The legal basis is Art. 6(1)(a) GDPR. You can turn the feature off in the settings, and the app then deletes the addresses.</p>
+<p>You can optionally use the Android Geocoder to look up addresses for recorded start and end points. The setting is off by default. The Geocoder can send precise coordinates to the geocoding service of your device, whose provider can vary. The app stores the resulting addresses locally. Exported CSV and PDF reports can include coordinates and any available addresses. The legal basis for address lookup is consent under Art. 6(1)(a) GDPR. Turning address lookup off in Settings removes the addresses stored in the app. Remove copies you exported separately.</p>
   </section>
 <section id="export" aria-labelledby="export-heading">
     <h2 id="export-heading">Exports and backups</h2>
     <p>You choose where to save PDF, CSV and encrypted backups. If you select cloud storage or share a file, your chosen service or recipient receives that file. Copies outside the app remain until you delete them there.</p>
 <p>Optionally, the app saves an encrypted backup every week to a folder you choose and keeps the last four files. The password is stored encrypted with the Android Keystore on the device.</p>
+    <p id="recording-diagnostics">The optional recording diagnostics log stores up to 200 dated recording events locally. Turning diagnostics off deletes the log. You can export it as CSV and choose the recipient or storage provider.</p>
   </section>
 <section id="ads" aria-labelledby="ads-heading">
     <h2 id="ads-heading">Advertising and consent</h2>
     <p>When ads are enabled, Google AdMob banners appear under Reports, except while a trip is being recorded. Google UMP checks consent and stores your choice. The EEA provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. Consent and ad requests may involve IP address, app and device details, ad identifiers, approximate location, consent data, ad interactions and diagnostics. Google and partners named in the consent form may use this data to serve ads, measure results, prevent fraud and, where consent is required and given, personalise ads. Processing may occur outside the EEA. Google explains retention and safeguards in its notices.</p>
 <p>Where consent is required, GDPR Article 6(1)(a) applies, along with section 25(1) TDDDG for access to devices in Germany. Documenting a choice may rely on GDPR Article 6(1)(c). You can decline or change or withdraw consent for the future. When available, the options are in “Mehr” → “Datenschutz für Werbung”.</p><div class="related"><a href="https://policies.google.com/privacy?hl=en">Google · Privacy policy</a><a href="https://policies.google.com/technologies/partner-sites?hl=en">Google AdMob</a></div>
+    <p id="ad-free-purchase">An optional one-time purchase through Google Play removes ads. Google Play handles payments. The app checks or restores the purchase with Google Play and saves the entitlement on your device. Processing needed to provide the purchase relies on Art. 6(1)(b) GDPR.</p>
   </section>
 <section id="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">Contact and website hosting</h2>

@@ -85,7 +85,7 @@
 <div class="hero">
 <h1>Pravila privatnosti</h1>
 <p>Za aplikaciju MyFahrtenbuch za Android.</p>
-<time datetime="2026-11-22">22. studenoga 2026.</time>
+<time datetime="2026-11-28">2026-11-28</time>
 </div>
 <nav class="toc" aria-label="Pravila privatnosti"><a href="#logbook">Evidencija vožnji i računi</a><a href="#gps">GPS i Bluetooth u vozilu</a><a href="#export">Izvoz i sigurnosne kopije</a><a href="#ads">Oglasi i privola</a><a href="#rights">Vaša prava</a></nav>
 <section id="controller" aria-labelledby="controller-heading">
@@ -99,16 +99,18 @@
 <section id="gps" aria-labelledby="gps-heading">
     <h2 id="gps-heading">GPS i Bluetooth u vozilu</h2>
     <p>GPS je opcionalan. Pri snimanju aplikacija obrađuje precizan položaj i u pozadini i uz zaključan zaslon. Čuva početne i završne koordinate, udaljenost, vrijeme i otkrivene prekide GPS-a. Opcionalni Bluetooth pokreće i završava snimanje pri spajanju i odspajanju odabranog uparenog uređaja. Traži Bluetooth i lokaciju u pozadini. Obavijest pokazuje aktivno snimanje. Voditelj i AdMob ne primaju podatke vožnje ni GPS-a. Osnova je čl. 6. st. 1. t. b. Automatiku možete isključiti ili ukinuti dozvole u Androidu.</p>
-<p>Po izboru aplikacija pretvara GPS točke u adrese. Za to Android Geocoder šalje koordinate usluzi geokodiranja uređaja, na većini uređaja Googleu. Adrese ostaju na uređaju. Pravna osnova je čl. 6. st. 1. t. (a) GDPR-a. Funkciju možete isključiti u postavkama i aplikacija tada briše adrese.</p>
+<p>Po želji možete koristiti Android Geocoder za traženje adresa za snimljene početne i završne točke. Postavka je prema zadanim postavkama isključena. Geokoder može poslati precizne koordinate usluzi geokodiranja vašeg uređaja, čiji pružatelj usluga može varirati. Aplikacija lokalno pohranjuje dobivene adrese. Izvezena CSV i PDF izvješća mogu sadržavati koordinate i sve dostupne adrese. Pravna osnova za traženje adrese je suglasnost prema članku 6. stavku 1. točki (a) GDPR-a. Isključivanjem traženja adrese u Postavkama uklanjaju se adrese pohranjene u aplikaciji. Uklonite kopije koje ste zasebno izvezli.</p>
   </section>
 <section id="export" aria-labelledby="export-heading">
     <h2 id="export-heading">Izvoz i sigurnosne kopije</h2>
     <p>Birate gdje ćete spremiti PDF, CSV i šifrirane sigurnosne kopije. Ako odaberete oblak ili podijelite datoteku, odabrana usluga ili primatelj dobiva tu datoteku. Vanjske kopije brišu se zasebno.</p>
 <p>Po izboru aplikacija svaki tjedan sprema šifriranu sigurnosnu kopiju u mapu koju odaberete i čuva posljednje četiri datoteke. Lozinka se čuva šifrirana pomoću Android Keystorea na uređaju.</p>
+    <p id="recording-diagnostics">Opcijski dnevnik dijagnostike snimanja pohranjuje do 200 datiranih događaja snimanja lokalno. Isključivanjem dijagnostike briše se zapisnik. Možete ga izvesti kao CSV i odabrati primatelja ili pružatelja usluge pohrane.</p>
   </section>
 <section id="ads" aria-labelledby="ads-heading">
     <h2 id="ads-heading">Oglasi i privola</h2>
     <p>Ako su oglasi uključeni, Google AdMob ih prikazuje u izvještajima izvan snimanja. Google UMP provjerava privolu i pohranjuje odabir. Pružatelj u EGP-u je Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irska. Google i navedeni partneri mogu obrađivati IP, podatke o aplikaciji i uređaju, oglasne identifikatore, približnu lokaciju, privole, interakcije i dijagnostiku za prikaz, mjerenje, zaštitu od prijevara i personalizaciju uz potrebnu privolu. Obrada može biti izvan EGP-a. Google opisuje pohranu i zaštitu. Ako se traži privola, primjenjuje se čl. 6. st. 1. t. a, a za pristup uređaju u Njemačkoj § 25 st. 1 TDDDG. Evidentiranje odabira može se temeljiti na t. c. Privolu možete odbiti ili povući za budućnost. Dostupne opcije su pod „Mehr” → „Datenschutz für Werbung”.</p><div class="related"><a href="https://policies.google.com/privacy?hl=hr">Google · Pravila privatnosti</a><a href="https://policies.google.com/technologies/partner-sites?hl=hr">Google AdMob</a></div>
+    <p id="ad-free-purchase">Neobavezna jednokratna kupnja putem Google Playa uklanja oglase. Google Play upravlja plaćanjima. Aplikacija provjerava ili vraća kupnju putem Google Playa i sprema pravo na vaš uređaj. Obrada potrebna za kupnju ima pravni temelj u članku 6(1)(b) GDPR-a.</p>
   </section>
 <section id="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">Kontakt i hosting</h2>

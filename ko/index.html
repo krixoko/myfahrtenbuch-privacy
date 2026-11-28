@@ -85,7 +85,7 @@
 <div class="hero">
 <h1>개인정보 처리방침</h1>
 <p>Android용 MyFahrtenbuch 앱에 적용됩니다.</p>
-<time datetime="2026-11-22">2026년 11월 22일</time>
+<time datetime="2026-11-28">2026-11-28</time>
 </div>
 <nav class="toc" aria-label="개인정보 처리방침"><a href="#logbook">운행 기록과 영수증</a><a href="#gps">GPS 및 차량 블루투스</a><a href="#export">내보내기와 백업</a><a href="#ads">광고와 동의</a><a href="#rights">이용자의 권리</a></nav>
 <section id="controller" aria-labelledby="controller-heading">
@@ -99,16 +99,18 @@
 <section id="gps" aria-labelledby="gps-heading">
     <h2 id="gps-heading">GPS 및 차량 블루투스</h2>
     <p>GPS는 선택 기능입니다. 운행 기록 중에는 화면이 잠겨 있고 앱이 백그라운드에 있어도 정확한 위치를 처리합니다. 출발지와 도착지 좌표, 거리, 시간 및 감지된 GPS 중단을 저장합니다. 선택 기능인 차량 블루투스는 지정한 페어링 기기의 연결과 해제에 따라 기록을 시작하고 끝냅니다. 블루투스와 백그라운드 위치 권한이 필요합니다. 기록 중에는 알림이 표시됩니다. 운행 기록이나 GPS 데이터는 처리자나 AdMob에 전달되지 않습니다. 법적 근거는 GDPR 제6조 제1항 (b)입니다. 자동 기록을 끄거나 Android에서 권한을 철회할 수 있습니다.</p>
-<p>선택 사항으로 앱은 GPS 지점을 주소로 변환합니다. 이를 위해 Android Geocoder가 좌표를 기기의 지오코딩 서비스(대부분의 기기에서 Google)로 보냅니다. 주소는 기기에 저장됩니다. 법적 근거는 GDPR 제6조 제1항 (a)입니다. 설정에서 이 기능을 끌 수 있으며, 그러면 앱이 주소를 삭제합니다.</p>
+<p>선택적으로 Android Geocoder를 사용하여 기록된 시작 및 끝 지점의 주소를 조회할 수 있습니다. 이 설정은 기본적으로 꺼져 있습니다. 지오코더는 제공자가 다를 수 있는 장치의 지오코딩 서비스에 정확한 좌표를 보낼 수 있습니다. 앱은 결과 주소를 로컬에 저장합니다. 내보낸 CSV 및 PDF 보고서에는 좌표와 사용 가능한 주소가 포함될 수 있습니다. 주소 조회의 법적 근거는 GDPR 6(1)(a)조에 따른 동의입니다. 설정에서 주소 조회를 끄면 앱에 저장된 주소가 제거됩니다. 별도로 내보낸 복사본을 제거합니다.</p>
   </section>
 <section id="export" aria-labelledby="export-heading">
     <h2 id="export-heading">내보내기와 백업</h2>
     <p>PDF, CSV 및 암호화된 백업의 저장 위치는 이용자가 선택합니다. 클라우드에 저장하거나 파일을 공유하면 선택한 서비스 또는 수신자가 파일을 받습니다. 외부에 저장된 복사본은 따로 삭제해야 합니다.</p>
 <p>선택 사항으로 앱은 매주 선택한 폴더에 암호화된 백업을 저장하고 최근 4개 파일을 보관합니다. 비밀번호는 Android Keystore로 암호화되어 기기에 저장됩니다.</p>
+    <p id="recording-diagnostics">선택적 녹화 진단 로그는 최대 200개의 날짜별 녹화 이벤트를 로컬에 저장합니다. 진단을 끄면 로그가 삭제됩니다. CSV로 내보내고 수신자 또는 저장소 공급자를 선택할 수 있습니다.</p>
   </section>
 <section id="ads" aria-labelledby="ads-heading">
     <h2 id="ads-heading">광고와 동의</h2>
     <p>광고를 켜면 운행 기록 중이 아닌 때 Google AdMob 배너가 보고서에 표시됩니다. Google UMP는 동의 상태를 확인하고 선택을 저장합니다. 유럽경제지역의 공급자는 Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, 아일랜드입니다. Google과 안내된 파트너는 IP 주소, 앱과 기기 정보, 광고 식별자, 대략적 위치, 동의, 광고 상호작용 및 진단 정보를 광고 제공, 측정, 사기 방지와 필요한 동의에 따른 개인화에 처리할 수 있습니다. 유럽경제지역 외부에서 처리할 수 있습니다. 보관 기간과 보호조치는 Google 안내를 참조하세요. 동의가 필요한 때에는 GDPR 제6조 제1항 (a)가 적용되며, 독일에서 기기에 접근하는 경우 TDDDG 제25조 제1항이 적용됩니다. 선택 기록의 법적 근거는 GDPR 제6조 제1항 (c)일 수 있습니다. 동의를 거부하거나 향후 효력에 대해 철회할 수 있습니다. 제공되는 설정은 “Mehr” → “Datenschutz für Werbung”에서 확인할 수 있습니다.</p><div class="related"><a href="https://policies.google.com/privacy?hl=ko">Google · 개인정보 처리방침</a><a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google AdMob</a></div>
+    <p id="ad-free-purchase">Google Play를 통한 선택적인 일회성 구매는 광고를 제거합니다. Google Play에서 결제를 처리합니다. 앱은 Google Play를 통한 구매를 확인하거나 복원하고 해당 권한을 기기에 저장합니다. 구매를 제공하는 데 필요한 처리는 GDPR 6(1)(b)조에 법적 근거가 있습니다.</p>
   </section>
 <section id="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">연락처와 사이트 호스팅</h2>

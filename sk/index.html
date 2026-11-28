@@ -85,7 +85,7 @@
 <div class="hero">
 <h1>Zásady ochrany súkromia</h1>
 <p>Pre aplikáciu MyFahrtenbuch pre Android.</p>
-<time datetime="2026-11-22">22. novembra 2026</time>
+<time datetime="2026-11-28">2026-11-28</time>
 </div>
 <nav class="toc" aria-label="Zásady ochrany súkromia"><a href="#logbook">Kniha jázd a doklady</a><a href="#gps">GPS a Bluetooth vo vozidle</a><a href="#export">Export a zálohy</a><a href="#ads">Reklama a súhlas</a><a href="#rights">Vaše práva</a></nav>
 <section id="controller" aria-labelledby="controller-heading">
@@ -99,16 +99,18 @@
 <section id="gps" aria-labelledby="gps-heading">
     <h2 id="gps-heading">GPS a Bluetooth vo vozidle</h2>
     <p>GPS je voliteľné. Počas záznamu aplikácia spracúva presnú polohu aj na pozadí a pri uzamknutej obrazovke. Ukladá súradnice začiatku a konca, vzdialenosť, časy a zistené výpadky. Voliteľné Bluetooth spúšťa a ukončuje záznam pri pripojení a odpojení vybraného spárovaného zariadenia. Vyžaduje Bluetooth a polohu na pozadí. Aktívny záznam ukazuje oznámenie. Údaje jázd a GPS nedostáva prevádzkovateľ ani AdMob. Základ: čl. 6 ods. 1 písm. b) GDPR. Automatiku možno vypnúť a oprávnenia odobrať v Androide.</p>
-<p>Voliteľne aplikácia prevádza body GPS na adresy. Geocoder systému Android na to odosiela súradnice geokódovacej službe zariadenia, na väčšine zariadení spoločnosti Google. Adresy zostávajú v zariadení. Právnym základom je čl. 6 ods. 1 písm. a GDPR. Funkciu môžete vypnúť v nastaveniach a aplikácia adresy vymaže.</p>
+<p>Voliteľne môžete použiť Android Geocoder na vyhľadanie adries pre zaznamenané počiatočné a koncové body. Nastavenie je predvolene vypnuté. Geocoder môže poslať presné súradnice geokódovacej službe vášho zariadenia, ktorej poskytovateľ sa môže líšiť. Aplikácia ukladá výsledné adresy lokálne. Exportované správy CSV a PDF môžu obsahovať súradnice a všetky dostupné adresy. Právnym základom pre vyhľadávanie adries je súhlas podľa článku 6 ods. 1 písm. a) GDPR. Vypnutím vyhľadávania adries v Nastaveniach sa odstránia adresy uložené v aplikácii. Odstráňte kópie, ktoré ste exportovali samostatne.</p>
   </section>
 <section id="export" aria-labelledby="export-heading">
     <h2 id="export-heading">Export a zálohy</h2>
     <p>Vyberáte miesto uloženia PDF, CSV a šifrovaných záloh. Pri uložení do cloudu alebo zdieľaní dostane súbor zvolená služba alebo príjemca. Kópie mimo aplikácie vymažte osobitne.</p>
 <p>Voliteľne aplikácia každý týždeň uloží šifrovanú zálohu do priečinka, ktorý vyberiete, a ponechá posledné štyri súbory. Heslo je uložené šifrovane pomocou Android Keystore v zariadení.</p>
+    <p id="recording-diagnostics">Voliteľný protokol diagnostiky nahrávania lokálne ukladá až 200 záznamov s dátumom. Vypnutím diagnostiky sa vymaže protokol. Môžete ho exportovať ako CSV a vybrať príjemcu alebo poskytovateľa úložiska.</p>
   </section>
 <section id="ads" aria-labelledby="ads-heading">
     <h2 id="ads-heading">Reklama a súhlas</h2>
     <p>Ak je povolená reklama, Google AdMob zobrazuje bannery v prehľadoch mimo záznamu. Google UMP kontroluje súhlas a ukladá výber. Poskytovateľom v EHP je Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Írsko. Google a označení partneri môžu spracúvať IP, údaje o zariadení a aplikácii, reklamné identifikátory, približnú polohu, súhlas, interakcie a diagnostiku na poskytovanie a meranie reklamy, prevenciu podvodov a personalizáciu s potrebným súhlasom. Spracovanie môže prebiehať mimo EHP. Google opisuje uchovávanie aj ochranu. Pri potrebnom súhlase platí čl. 6 ods. 1 písm. a) GDPR a pri prístupe k zariadeniu v Nemecku § 25 ods. 1 TDDDG. Dokladovanie voľby môže vychádzať z písm. c). Súhlas možno odmietnuť alebo odvolať do budúcnosti. Dostupné voľby sú v „Mehr“ → „Datenschutz für Werbung“.</p><div class="related"><a href="https://policies.google.com/privacy?hl=sk">Google · Zásady ochrany súkromia</a><a href="https://policies.google.com/technologies/partner-sites?hl=sk">Google AdMob</a></div>
+    <p id="ad-free-purchase">Voliteľný jednorazový nákup cez Google Play odstráni reklamy. Platby spravuje Google Play. Aplikácia skontroluje alebo obnoví nákup v službe Google Play a uloží nárok do vášho zariadenia. Spracovanie potrebné na uskutočnenie nákupu má právny základ v článku 6 ods. 1 písm. b) GDPR.</p>
   </section>
 <section id="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">Kontakt a prevádzka stránky</h2>

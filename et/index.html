@@ -85,7 +85,7 @@
 <div class="hero">
 <h1>Privaatsuspoliitika</h1>
 <p>MyFahrtenbuchi Androidi rakenduse kohta.</p>
-<time datetime="2026-11-22">22. november 2026</time>
+<time datetime="2026-11-28">2026-11-28</time>
 </div>
 <nav class="toc" aria-label="Privaatsuspoliitika"><a href="#logbook">Sõidupäevik ja kviitungid</a><a href="#gps">GPS ja auto Bluetooth</a><a href="#export">Eksport ja varukoopiad</a><a href="#ads">Reklaam ja nõusolek</a><a href="#rights">Teie õigused</a></nav>
 <section id="controller" aria-labelledby="controller-heading">
@@ -99,16 +99,18 @@
 <section id="gps" aria-labelledby="gps-heading">
     <h2 id="gps-heading">GPS ja auto Bluetooth</h2>
     <p>GPS on valikuline. Salvestamise ajal töötleb rakendus täpset asukohta ka taustal ja lukustatud ekraaniga. Ta salvestab algus- ja lõppkoordinaadid, vahemaa, ajad ja tuvastatud katkestused. Valikuline Bluetooth alustab ja lõpetab salvestuse valitud seotud seadme ühendamisel ja ühenduse katkemisel. See vajab Bluetoothi ja taustal asukoha luba. Teavitus näitab salvestust. Sõidu- ega GPS-andmeid ei edastata vastutavale töötlejale ega AdMobi teenusele. Alus on IKÜMi artikli 6 lõike 1 punkt b. Automaatika saab välja lülitada või Androidis loa tühistada.</p>
-<p>Soovi korral teisendab rakendus GPS-punktid aadressideks. Selleks saadab Androidi Geocoder koordinaadid seadme geokodeerimisteenusele, enamikus seadmetes Google&#39;ile. Aadressid jäävad seadmesse. Õiguslik alus on IKÜM artikli 6 lõike 1 punkt a. Funktsiooni saab seadetes välja lülitada ja rakendus kustutab siis aadressid.</p>
+<p>Soovi korral saate salvestatud algus- ja lõpp-punktide aadresside otsimiseks kasutada Android Geocoderit. Seade on vaikimisi välja lülitatud. Geokooder võib saata teie seadme geokodeerimisteenusele täpsed koordinaadid, mille pakkuja võib erineda. Rakendus salvestab saadud aadressid kohapeal. Eksporditud CSV- ja PDF-aruanded võivad sisaldada koordinaate ja kõiki saadaolevaid aadresse. Aadressiotsingu õiguslik alus on GDPR-i artikli 6 lõike 1 punkti a kohane nõusolek. Aadressiotsingu väljalülitamisel seadetes eemaldatakse rakendusse salvestatud aadressid. Eemaldage eraldi eksporditud koopiad.</p>
   </section>
 <section id="export" aria-labelledby="export-heading">
     <h2 id="export-heading">Eksport ja varukoopiad</h2>
     <p>Valite PDF-, CSV- ja krüpteeritud varukoopiate asukoha. Pilvesalvestuse või jagamise korral saab valitud teenus või saaja faili. Välised koopiad kustutatakse eraldi.</p>
 <p>Soovi korral salvestab rakendus igal nädalal krüpteeritud varukoopia teie valitud kausta ja hoiab alles neli viimast faili. Parool on seadmes krüpteeritult salvestatud Androidi Keystore&#39;i abil.</p>
+    <p id="recording-diagnostics">Valikuline salvestusdiagnostika logi salvestab kohapeal kuni 200 kuupäevaga salvestussündmust. Diagnostika väljalülitamine kustutab logi. Saate selle eksportida CSV-vormingus ja valida adressaadi või salvestusruumi pakkuja.</p>
   </section>
 <section id="ads" aria-labelledby="ads-heading">
     <h2 id="ads-heading">Reklaam ja nõusolek</h2>
     <p>Kui reklaam on lubatud, kuvab Google AdMob ribareklaame aruannetes väljaspool sõidu salvestamist. Google UMP kontrollib nõusolekut ja salvestab valiku. EMP teenusepakkuja on Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Iirimaa. Google ja loetletud partnerid võivad töödelda IP-aadressi, rakenduse ja seadme andmeid, reklaamitunnuseid, ligikaudset asukohta, nõusolekut, reklaamitoiminguid ja diagnostikat kuvamiseks, mõõtmiseks, pettuste vältimiseks ning nõusolekul isikupärastamiseks. Töötlemine võib toimuda väljaspool EMPd. Google kirjeldab säilitamist ja kaitsemeetmeid. Vajadusel on aluseks IKÜMi artikli 6 lõike 1 punkt a ja Saksamaal seadme juurdepääsuks TDDDG § 25 lõige 1. Valiku dokumenteerimine võib põhineda punktil c. Võite keelduda või nõusoleku tulevikuks tagasi võtta. Saadaolevad valikud leiate jaotisest „Mehr” → „Datenschutz für Werbung”.</p><div class="related"><a href="https://policies.google.com/privacy?hl=et">Google · Privaatsuspoliitika</a><a href="https://policies.google.com/technologies/partner-sites?hl=et">Google AdMob</a></div>
+    <p id="ad-free-purchase">Valikuline ühekordne ost Google Play kaudu eemaldab reklaamid. Google Play tegeleb maksetega. Rakendus kontrollib või taastab ostu Google Playga ja salvestab õiguse teie seadmesse. Ostu sooritamiseks vajalikul töötlemisel on õiguslik alus GDPR-i artikli 6 lõike 1 punktis b.</p>
   </section>
 <section id="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">Kontakt ja veebimajutus</h2>

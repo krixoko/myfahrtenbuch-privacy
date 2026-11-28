@@ -85,7 +85,7 @@
 <div class="hero">
 <h1>Tietosuojaseloste</h1>
 <p>Koskee MyFahrtenbuchin Android-sovellusta.</p>
-<time datetime="2026-11-22">22. marraskuuta 2026</time>
+<time datetime="2026-11-28">2026-11-28</time>
 </div>
 <nav class="toc" aria-label="Tietosuojaseloste"><a href="#logbook">Ajopäiväkirja ja kuitit</a><a href="#gps">GPS ja auton Bluetooth</a><a href="#export">Vienti ja varmuuskopiot</a><a href="#ads">Mainonta ja suostumus</a><a href="#rights">Oikeutesi</a></nav>
 <section id="controller" aria-labelledby="controller-heading">
@@ -99,16 +99,18 @@
 <section id="gps" aria-labelledby="gps-heading">
     <h2 id="gps-heading">GPS ja auton Bluetooth</h2>
     <p>GPS on valinnainen. Tallennuksessa sovellus käsittelee tarkkaa sijaintia taustalla ja näytön ollessa lukittuna. Se tallentaa lähtö- ja päätepisteen koordinaatit, matkan, ajat ja havaitut GPS-katkokset. Valinnainen Bluetooth aloittaa ja lopettaa tallennuksen valitun pariliitetyn laitteen yhteystilan mukaan. Se tarvitsee Bluetooth- ja taustasijaintiluvat. Ilmoitus näyttää tallennuksen. Ajo- tai GPS-tietoja ei lähetetä rekisterinpitäjälle eikä AdMobille. Peruste on GDPR:n 6 artiklan 1 kohdan b alakohta. Voit poistaa automatiikan tai peruuttaa Android-luvat.</p>
-<p>Valinnaisesti sovellus muuntaa GPS-pisteet osoitteiksi. Tätä varten Androidin Geocoder lähettää koordinaatit laitteen geokoodauspalveluun, useimmissa laitteissa Googlelle. Osoitteet pysyvät laitteella. Peruste on GDPR:n 6 artiklan 1 kohdan a alakohta. Voit poistaa toiminnon asetuksista, jolloin sovellus poistaa osoitteet.</p>
+<p>Voit halutessasi etsiä tallennettujen aloitus- ja päätepisteiden osoitteita Android Geocoderin avulla. Asetus on oletuksena pois päältä. Geokooderi voi lähettää tarkkoja koordinaatteja laitteesi geokoodauspalveluun, jonka tarjoaja voi vaihdella. Sovellus tallentaa tuloksena saadut osoitteet paikallisesti. Viedyt CSV- ja PDF-raportit voivat sisältää koordinaatit ja kaikki käytettävissä olevat osoitteet. Osoitteenhaun oikeusperusta on GDPR:n artiklan 6(1) a) mukainen suostumus. Osoitteenhaun poistaminen käytöstä asetuksista poistaa sovellukseen tallennetut osoitteet. Poista erikseen viemäsi kopiot.</p>
   </section>
 <section id="export" aria-labelledby="export-heading">
     <h2 id="export-heading">Vienti ja varmuuskopiot</h2>
     <p>Valitset PDF- ja CSV-tiedostojen sekä salattujen varmuuskopioiden sijainnin. Valitsemasi pilvipalvelu tai vastaanottaja saa tiedoston, jos tallennat sen pilveen tai jaat sen. Poista ulkopuoliset kopiot erikseen.</p>
 <p>Valinnaisesti sovellus tallentaa joka viikko salatun varmuuskopion valitsemaasi kansioon ja säilyttää neljä viimeisintä tiedostoa. Salasana tallennetaan salattuna Androidin Keystoreen laitteella.</p>
+    <p id="recording-diagnostics">Valinnainen tallennusdiagnostiikkaloki tallentaa jopa 200 päivättyä tallennustapahtumaa paikallisesti. Diagnostiikan poistaminen käytöstä poistaa lokin. Voit viedä sen CSV-muodossa ja valita vastaanottajan tai tallennustilan tarjoajan.</p>
   </section>
 <section id="ads" aria-labelledby="ads-heading">
     <h2 id="ads-heading">Mainonta ja suostumus</h2>
     <p>Jos mainokset ovat käytössä, Google AdMob näyttää bannereita raporteissa ajon tallennuksen ulkopuolella. Google UMP tarkistaa suostumuksen ja tallentaa valinnan. ETA:ssa palveluntarjoaja on Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlanti. Google ja nimetyt kumppanit voivat käsitellä IP-osoitetta, laite- ja sovellustietoja, mainostunnisteita, likimääräistä sijaintia, suostumusta, vuorovaikutusta ja diagnostiikkaa mainosten näyttämiseen, mittaamiseen, petosten torjuntaan ja suostumuksella personointiin. Käsittelyä voi tapahtua ETA:n ulkopuolella. Googlen ohjeet kertovat säilytyksestä ja suojasta. Tarvittaessa suostumuksen peruste on GDPR:n 6 artiklan 1 kohdan a alakohta ja Saksassa laitteen käytössä TDDDG:n 25 §:n 1 momentti. Valinnan dokumentointi voi perustua c alakohtaan. Voit kieltäytyä tai peruuttaa suostumuksen jatkossa. Saatavilla olevat asetukset löytyvät kohdasta ”Mehr” → ”Datenschutz für Werbung”.</p><div class="related"><a href="https://policies.google.com/privacy?hl=fi">Google · Tietosuojaseloste</a><a href="https://policies.google.com/technologies/partner-sites?hl=fi">Google AdMob</a></div>
+    <p id="ad-free-purchase">Valinnainen kertaostos Google Playn kautta poistaa mainokset. Google Play hoitaa maksut. Sovellus tarkistaa tai palauttaa ostoksen Google Playssa ja tallentaa oikeuden laitteellesi. Ostoksen suorittamiseen tarvittavalla käsittelyllä on oikeusperusta GDPR:n 6 artiklan 1 kohdan b alakohdassa.</p>
   </section>
 <section id="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">Yhteydenotto ja sivun ylläpito</h2>

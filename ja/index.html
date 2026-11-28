@@ -85,7 +85,7 @@
 <div class="hero">
 <h1>プライバシーポリシー</h1>
 <p>Android 版 MyFahrtenbuch が対象です。</p>
-<time datetime="2026-11-22">2026年11月22日</time>
+<time datetime="2026-11-28">2026-11-28</time>
 </div>
 <nav class="toc" aria-label="プライバシーポリシー"><a href="#logbook">運行記録と領収書</a><a href="#gps">GPS と車載 Bluetooth</a><a href="#export">書き出しとバックアップ</a><a href="#ads">広告と同意</a><a href="#rights">利用者の権利</a></nav>
 <section id="controller" aria-labelledby="controller-heading">
@@ -99,16 +99,18 @@
 <section id="gps" aria-labelledby="gps-heading">
     <h2 id="gps-heading">GPS と車載 Bluetooth</h2>
     <p>GPS は任意です。記録中はバックグラウンドや画面ロック中も高精度の位置情報を処理し、出発・到着座標、距離、時刻、検出した GPS の途切れを保存します。任意の車載 Bluetooth 機能は、選んだペアリング済み機器の接続と切断に応じて記録を開始・終了します。Bluetooth とバックグラウンド位置情報の権限が必要です。記録中は通知を表示します。走行データや GPS データが管理者や AdMob に送信されることはありません。法的根拠は GDPR 第6条第1項(b)です。自動記録をオフにしたり、Android の権限を取り消したりできます。</p>
-<p>任意で、アプリは GPS 地点を住所に変換します。そのために Android Geocoder が座標を端末のジオコーディングサービス（多くの端末では Google）に送信します。住所は端末内に保存されます。法的根拠は GDPR 第6条第1項(a)です。設定でこの機能をオフにでき、その場合アプリは住所を削除します。</p>
+<p>必要に応じて、Android ジオコーダーを使用して、記録された開始点と終了点の住所を検索できます。デフォルトでは設定はオフになっています。ジオコーダーは、プロバイダーが異なる場合があるデバイスのジオコーディング サービスに正確な座標を送信できます。アプリは結果のアドレスをローカルに保存します。エクスポートされた CSV および PDF レポートには、座標と使用可能なアドレスを含めることができます。住所検索の法的根拠は、GDPR の第 6 条 (1) (a) に基づく同意です。設定でアドレス検索をオフにすると、アプリに保存されているアドレスが削除されます。個別にエクスポートしたコピーを削除します。</p>
   </section>
 <section id="export" aria-labelledby="export-heading">
     <h2 id="export-heading">書き出しとバックアップ</h2>
     <p>PDF、CSV、暗号化バックアップの保存先は利用者が選びます。クラウドに保存したり共有したりすると、選んだサービスや相手がファイルを受け取ります。アプリ外のコピーは個別に削除してください。</p>
 <p>任意で、アプリは毎週、選択したフォルダに暗号化されたバックアップを保存し、最新の4ファイルを保持します。パスワードは Android Keystore で暗号化して端末に保存されます。</p>
+    <p id="recording-diagnostics">オプションの記録診断ログには、最大 200 件の日付付き記録イベントがローカルに保存されます。診断をオフにすると、ログが削除されます。 CSV としてエクスポートし、受信者またはストレージプロバイダーを選択できます。</p>
   </section>
 <section id="ads" aria-labelledby="ads-heading">
     <h2 id="ads-heading">広告と同意</h2>
     <p>広告が有効な場合、記録中を除きレポートに Google AdMob のバナーが表示されます。Google UMP は同意状況を確認し、選択を保存します。欧州経済領域の提供元は Google Ireland Limited（Gordon House, Barrow Street, Dublin 4, Ireland）です。Google と表示されたパートナーは、IP アドレス、アプリ・端末情報、広告識別子、おおよその場所、同意、広告操作、診断情報を広告配信、測定、不正防止、必要な同意がある場合の個人化に利用できます。欧州経済領域外で処理されることもあります。保存期間と保護措置は Google の説明をご覧ください。同意が必要な場合は GDPR 第6条第1項(a)、ドイツでの端末アクセスには TDDDG 第25条第1項が適用されます。選択の記録は GDPR 第6条第1項(c)に基づく場合があります。同意を拒否し、将来に向けて撤回できます。利用可能な設定は「Mehr」→「Datenschutz für Werbung」にあります。</p><div class="related"><a href="https://policies.google.com/privacy?hl=ja">Google · プライバシーポリシー</a><a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google AdMob</a></div>
+    <p id="ad-free-purchase">Google Play を通じてオプションで 1 回限り購入すると、広告が削除されます。 Google Play が支払いを処理します。アプリは Google Play での購入を確認または復元し、権利をデバイスに保存します。購入を提供するために必要な処理には、GDPR の第 6 条 (1) (b) に法的根拠があります。</p>
   </section>
 <section id="contact" aria-labelledby="contact-heading">
     <h2 id="contact-heading">お問い合わせとサイトの運営</h2>
